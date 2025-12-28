@@ -1,0 +1,3 @@
+apple - apel
+car - mobil
+book - buku
